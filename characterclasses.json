@@ -1,0 +1,441 @@
+[
+  {
+    "code": "miner",
+    "enabled": true,
+    "traits": [
+      "Miner",
+      "Strong hands",
+      "mason",
+      "AdaptedToWar",
+      "Trenchwarfare"
+    ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-miner"
+      },
+      {
+        "code": "game:clothes-shoulder-clockmaker-apron",
+        "type": "item"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-lowerbody-miner-clean"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-foot-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-face-hunter-mask"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-waist-miner"
+      }
+    ]
+  },
+  {
+    "code": "Lumberjack",
+    "enabled": true,
+    "traits": [
+      "Lumberjack",
+      "timberwright",
+      "woodsman",
+      "druid",
+      "AdaptedToWar",
+      "Trenchwarfare"
+    
+    ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-face-leather-reinforced-mask"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-hand-commoner-gloves"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-upperbodyover-coat-short"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-woolen-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-sturdy-belt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-pastoral-pants"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-forlorn-shoes"
+      }
+    ]
+  },
+  {
+    "code": "farmer",
+    "enabled": true,
+    "traits": [
+      "Farmer",
+      "greenfingered",
+      "saddler",
+      "AdaptedToWar",
+      "Trenchwarfare"
+      
+    ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-head-straw-hat"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-face-grain"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-clockmaker-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-jord-robe"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-lowerbody-shepherd"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-forlorn-shoes"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-hand-blacksmith"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-waist-shepherd"
+      }
+    ]
+  },
+  {
+    "code": "blacksmith",
+    "enabled": true,
+    "traits": [
+      "Blacksmith",
+      "Strong hands",
+      "firestarter",
+      "smith",
+      "cokefurnacemaster",
+      "AdaptedToWar",
+      "Trenchwarfare"
+    ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-blacksmith-apron"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-temptress-velvet-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-blackguard-leggings"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-foot-blacksmith"
+      },
+      {
+        "type": "item",
+        "code": "aldiclasses:clothes-face-welding-mask"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-hand-heavy-leather-gloves"
+      }
+    ]
+  },
+  {
+    "code": "Trader",
+    "enabled": true,
+    "traits": [
+      "Trader",
+      "backpacker",
+      "culinary",
+      "tinkerer",
+      "AdaptedToWar",
+      "Trenchwarfare"
+    ],
+   "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-head-lackey-hat"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-woolen-scarf"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-noble-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-lowerbody-shepherd"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-lackey-breeches"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-temptress-velvet-shoes"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-neck-teardop-amulet"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-merchant-belt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-arm-bronze-bracelet"
+      }
+    ]
+  },
+  {
+    "code": "Tailor",
+    "enabled": true,
+    "traits": [
+      "Tailor",
+      "handwright",
+      "threadweaver",
+      "sailwright",
+      "AdaptedToWar",
+      "Trenchwarfare"
+    ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-face-tailor-mask"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbodyover-tailor-jacket"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-tailor-blouse"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-tailor-belt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-tailor-trousers"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-hand-tailor-gloves"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-tailor-shoes"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-arm-tailor-needlepuff"
+      }
+    ]  
+  },
+  {
+    "code": "gunmaker",
+    "enabled": true,
+    "traits": [
+      "gunmaker",
+      "WeaponsSpecialist",
+      "AdaptedToWar",
+      "Trenchwarfare"
+    
+    ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-clockmaker-apron"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-clockmaker-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbodyover-clockmaker-tunic"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-clockmaker-pants"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-clockmaker-shoes"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-hand-clockmaker-wristguard"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-clockmaker-belt"
+      }
+    ]
+  },
+  {
+    "code": "Heavy Raider",
+    "enabled": true,
+    "traits": [
+      "Heavy Raider",
+      "ShakingHands",
+      "Strong hands",
+      "BadHealer"
+    ],
+    "gear": [
+     {
+        "type": "item",
+        "code": "game:clothes-upperbody-hunter-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-fine-trousers"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-tigh-high-boots"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-neck-pinecone-amulet"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-face-corroded"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-hand-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-waist-alchemist"
+      }
+    ]
+  },
+  {
+    "code": "Raider",
+    "enabled": true,
+    "traits": [
+      "Raider",
+      "ShakingHands",
+      "BadHealer",
+      "MGSpecialist",
+      "Trenchwarfare"
+    ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-malefactor-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbodyover-malefactor-tunic"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-malefactor-cloak"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-malefactor-trousers"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-malefactor-boots"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-neck-malefactor-pendant"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-face-malefactor-mask"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-hand-malefactor-gloves"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-malefactor-sash"
+      }
+    ]
+  },
+  {
+    "code": "Ranger-Classe",
+    "enabled": true,
+    "traits": [
+      "ranger",
+      "AdaptedToWar"
+    
+    ],
+    "gear": [
+        {
+        "type": "item",
+        "code": "game:clothes-head-hunter-cape"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-hunter-poncho"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-hunters-green"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-upperbodyover-tailor"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-hunter-leggings"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-hunter-boots"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-face-hunter-mask"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-sturdy-belt"
+      }
+    ]
+  }
+    
+]
